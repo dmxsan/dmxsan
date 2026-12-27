@@ -4,7 +4,7 @@
 [![LinkedIn](assets/badges/linkedin.svg)](https://www.linkedin.com/in/dimasmaulanaichsan/)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0002--5026--4242-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0009-0002-5026-4242)
 [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-dmxsan-FFD21E?style=flat-square&logo=huggingface&logoColor=black)](https://huggingface.co/dmxsan)
-[![X](https://img.shields.io/badge/X-@dmxsan__-111111?style=flat-square&logo=x)](https://x.com/dmxsan_)
+[![X](https://img.shields.io/badge/X-@dmxsan_dev_-111111?style=flat-square&logo=x)](https://x.com/dmxsan_dev)
 
 Remote sensing, GIS, and GeoAI. Working with satellite imagery, land-cover change, and spatial data pipelines. 
 > Visit my personal website [dmxsan.dev](https://dmxsan.dev), with smaller experiments and prototypes on [XLab](https://lab.dmxsan.dev).
