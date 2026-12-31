@@ -1,0 +1,22 @@
+name: Verify
+
+on:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Check profile and local badge links
+        run: |
+          test -s README.md
+          grep -oE 'assets/badges/[a-zA-Z0-9._-]+[.]svg' README.md | while read -r badge; do
+            test -s "$badge" || exit 1
+          done
